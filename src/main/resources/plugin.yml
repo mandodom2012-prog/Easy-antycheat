@@ -1,0 +1,6 @@
+name: EasyAntiCheat
+version: '${version}'
+main: pl.mandodom.anticheat.EasyAntiCheat
+api-version: '1.21.11'
+author: mandodom2012-prog
+description: Prosty antycheat: blokada nieautoryzowanego latania i podejrzanych ruchow.
