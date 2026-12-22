@@ -1,0 +1,8 @@
+# Maksymalny dystans poziomy w jednym pakiecie ruchu.
+# Zbyt niska wartosc moze powodowac falszywe alarmy przy lagach.
+max-horizontal-step: 8.0
+max-vertical-step: 8.0
+max-horizontal-speed: 1.45
+console-alerts: true
+rollback: true
+block-non-op-flight: true
